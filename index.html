@@ -1,11 +1,11 @@
 <!doctype html>
 <html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<link rel="preload" href="welcome.png" as="image"><link rel="icon" href="icon.svg" type="image/svg+xml"><title>Дмитрий и Анастасия · 19 февраля 2027</title>
+<link rel="preload" href="welcome.webp" as="image"><link rel="icon" href="icon.svg" type="image/svg+xml"><title>Дмитрий и Анастасия · 19 февраля 2027</title>
 <style>
 @font-face{font-family:C;src:url(cormorant-ru.woff2);unicode-range:U+0400-052F}
 @font-face{font-family:C;src:url(cormorant.woff2);unicode-range:U+0000-00FF}
 @font-face{font-family:G;src:url(great-vibes-cyrillic.woff2)}
-@font-face{font-family:M;src:url(Montserrat.ttf)}
+@font-face{font-family:M;src:url(Montserrat.woff2)}
 *{box-sizing:border-box}
 html{scroll-behavior:smooth}
 body{margin:0;text-align:center;background:#fffdf8;color:#344f68;font:22px C,serif}
@@ -53,15 +53,15 @@ section{padding:66px 5%}
 }
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style>
-<link rel="stylesheet" href="pearl.css?v=15">
-<link rel="stylesheet" href="welcome.css?v=6">
+<link rel="stylesheet" href="pearl.css?v=16">
+<link rel="stylesheet" href="welcome.css?v=7">
 <body>
 <dialog tabindex="-1" id="welcome" aria-label="Свадебное приглашение">
 <button type="button" aria-label="Открыть приглашение Дмитрия и Анастасии">
 <span class="stationery"></span><span class="arrival">Вам пришло<br>приглашение</span><svg class="reverse-lid" viewBox="0 0 1169 1280" aria-hidden="true">
 <defs>
  <pattern id="velvet" width="400" height="130" patternUnits="userSpaceOnUse">
- <g id="patch"><svg width="200" height="65" preserveAspectRatio="none" viewBox="912 590 145 65"><image href="welcome.png" width="1169" height="1280"/></svg></g>
+ <g id="patch"><svg width="200" height="65" preserveAspectRatio="none" viewBox="912 590 145 65"><image href="welcome.webp" width="1169" height="1280"/></svg></g>
  <use href="#patch" transform="translate(400 0) scale(-1 1)"/>
  <use href="#patch" transform="translate(0 130) scale(1 -1)"/>
  <use href="#patch" transform="translate(400 130) scale(-1 -1)"/>
@@ -79,7 +79,7 @@ section{padding:66px 5%}
 <svg class="front-fold" viewBox="0 0 1169 1280" aria-hidden="true">
 <defs><clipPath id="pocketEdge"><path d="M47 253Q52 335 96 385L538 836Q585 879 633 836L1076 385Q1118 335 1119 253L1123 1041H46Z"/></clipPath></defs>
 <g clip-path="url(#pocketEdge)">
-<image href="welcome.png" width="1169" height="1280"/>
+<image href="welcome.webp" width="1169" height="1280"/>
 <rect width="1169" height="1280" fill="url(#velvet)" mask="url(#blend)"/>
 <path d="M47 253Q52 335 96 385L538 836Q585 879 633 836L1076 385Q1118 335 1119 253" fill="none" stroke="#f8f6f1" stroke-width="5" opacity=".65"/>
 </g></svg>
@@ -167,7 +167,7 @@ if(!location.hash){
 <defs>
 <radialGradient id="nacre" cx=".39" cy=".29" r=".73">
 <stop stop-color="#fff"/><stop offset=".23" stop-color="#fffefa"/><stop offset=".46" stop-color="#e0e1e9"/><stop offset=".69" stop-color="#bbb6b5"/><stop offset=".85" stop-color="#ece2d5"/><stop offset="1" stop-color="#fffdf5"/></radialGradient>
-<g id="bead"><circle r="8" fill="url(#nacre)"/><ellipse cx="-2.6" cy="-3.5" rx="2.4" ry="1.5" fill="white" transform="rotate(-23)"/><circle cx="4" cy="3" r="1" fill="#fff9"/></g>
+<radialGradient id="pearlShadow"><stop stop-color="#503928" stop-opacity=".43"/><stop offset="1" stop-color="#503928" stop-opacity="0"/></radialGradient><g id="bead"><circle cx="-2" cy="4" r="13" fill="url(#pearlShadow)"/><circle r="8" fill="url(#nacre)"/><ellipse cx="-2.6" cy="-3.5" rx="2.4" ry="1.5" fill="white" transform="rotate(-23)"/><circle cx="4" cy="3" r="1" fill="#fff9"/></g>
 <g id="facet"><path d="M0 -33L4 -25L0 -19L-4 -25Z" fill="#fffcf4" stroke="#ad9881" stroke-width=".8"/><path d="M0 -32L3 -25H0L-3 -25L0 -20" fill="#b9bbc4"/><circle cy="-29" r="1" fill="white"/></g>
 </defs>
 <path id="line" stroke="#c3b6a6" fill="none" d="M393 52 C360 180 66 99 66 225 S324 271 324 383 S70 432 70 541 Q70 596 195 611"/>
@@ -199,7 +199,7 @@ if(!location.hash){
 <filter id="soft-edge" x="-10%" y="-50%" width="120%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
 <mask id="heart-string"><path fill="none" stroke="white" stroke-width="33" stroke-linecap="round" stroke-linejoin="round" filter="url(#soft-edge)" d="M-10 162C66 190 103 112 202 120S312 212 403 195 Q481 135 489 64C478 13 423 12 397 59C354 7 284 48 330 126Q362 178 403 195 M531 199Q464 131 492 58C520 9 573 26 580 72C659 26 699 161 531 199 Q576 179 614 194C680 190 721 110 812 141S899 180 954 161"/></mask>
 </defs>
-<image href="hearts.png" width="940" height="228" mask="url(#heart-string)"/>
+<image href="hearts.webp" width="940" height="228" mask="url(#heart-string)"/>
 </svg><div id="timer"></div><h2>С нетерпением<br>ждём встречи<br>с вами!</h2></footer></main>
 <script>
 document.querySelector('.ribbon span').textContent='приглашение на свадьбу • '.repeat(12)
@@ -283,7 +283,16 @@ function tick(){
  const t=Math.max(0,Math.floor((Date.parse('2027-02-19T15:00:00+07:00')-Date.now())/1000))
  document.querySelector('#timer').innerHTML=[t/86400,t/3600%24,t/60%60,t%60].map((n,i)=>'<div>'+String(Math.floor(n)).padStart(2,'0')+'<small>'+['дней','часов','минут','секунд'][i]+'</small></div>').join('')
 }
-tick();setInterval(tick,1000)
+tick()
+let clockInterval
+new IntersectionObserver(([entry])=>{
+ clearInterval(clockInterval)
+ if(entry.isIntersecting){tick();clockInterval=setInterval(tick,1000)}
+}).observe(document.querySelector('footer'))
+const animations=new IntersectionObserver(entries=>{
+ for(const entry of entries)entry.target.classList.toggle('offscreen',!entry.isIntersecting)
+})
+for(const el of document.querySelectorAll('body>header,.winter,#rsvp'))animations.observe(el)
 for(const [id,list] of Object.entries({visit:['С удовольствием приду','К сожалению, не смогу','Сообщу позже'],drink:['Шампанское','Красное вино','Белое вино','Коньяк','Виски','Водка','Безалкогольные напитки']})){
  document.getElementById(id).innerHTML=list.map(v=>'<label><input name="'+id+'" type='+(id==='visit'?'radio required':'checkbox')+' value="'+v+'"> '+v+'</label>').join('')
 }
@@ -321,6 +330,7 @@ cell.textContent=i
 if(i===19){cell.setAttribute('aria-label','19 февраля, день свадьбы');cell.innerHTML+='<svg viewBox="0 0 70 60"><path d="M42 55C25 49 1 32 6 16C10 2 28 5 35 21C44 1 64 1 64 17Q64 32 40 56"/></svg>'}
 }
 </script></html>
+
 
 
 

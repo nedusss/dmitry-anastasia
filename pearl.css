@@ -2,7 +2,7 @@ body{max-width:540px;margin:auto;background:#fafaf4;color:#344355;font:22px/1.08
 html{background:#dce7ee}
 body{overflow-x:clip;overflow-y:visible}
 main{overflow-x:clip}
-header{height:max(117svh,770px);background:url(silk.png) 50% 53%/100% 300%}
+header{height:max(117svh,770px);background:url(silk.webp) 50% 53%/100% 300%}
 .ribbon{background:#475e74;color:white;white-space:nowrap;font-size:18px;line-height:1.55}
 .ribbon span{display:block;animation:roll 22s linear infinite;width:max-content}
 @keyframes roll{to{transform:translateX(-50%)}}
@@ -18,7 +18,7 @@ section{padding:60px 7%}
 h2{font-size:min(10.6vw,54px);line-height:.96}
 p{font-size:clamp(19px,5.25vw,26px);line-height:1.08;margin:32px auto}
 .ball{position:absolute;border-radius:100%;background:radial-gradient(circle at 29% 26%,white 2%,transparent 14%),radial-gradient(ellipse at 68% 32%,white 5%,transparent 35%),radial-gradient(circle at 57% 77%,#fff,#cad2da 31%,#f9f8ef 49%,#abb4bf 63%,#fffdf7 69%,#a7acb3);box-shadow:4px 8px 12px #33456126;aspect-ratio:1}
-.winter{position:relative;isolation:isolate;container-type:inline-size;margin:20px -8.14% -32px;aspect-ratio:720/1120;--scene:url(pearl-letter.png) center top/100% auto no-repeat;background:var(--scene);perspective:1600px}
+.winter{position:relative;isolation:isolate;container-type:inline-size;margin:20px -8.14% -32px;aspect-ratio:720/1120;--scene:url(pearl-letter.webp) center top/100% auto no-repeat;background:var(--scene);perspective:1600px}
 .winter:before,.lining,.flap,.pocket{content:"";position:absolute;inset:0;pointer-events:none}
 .winter:before{background:linear-gradient(#fafaf4,transparent 11%,transparent 86%,#fafaf4);z-index:6}
 .lining,.pocket{inset:35.1% 5.5% 21% 6.5%;opacity:0;transition:opacity .08s 1.26s}
@@ -44,7 +44,7 @@ p{font-size:clamp(19px,5.25vw,26px);line-height:1.08;margin:32px auto}
 .plan h2{padding-top:6cqw;font-size:10.6cqw}
 .plan:after{content:"❄";position:absolute;top:13.57%;left:50%;transform:translate(-50%,-50%);font:6cqw Georgia;color:#72869d}
 .plan svg{position:absolute;width:100%;height:100%;inset:0}
-#strand,#pendant{filter:drop-shadow(0 1px 1px #715d5040) drop-shadow(-3px 6px 5px #50433645)}
+#pendant{filter:drop-shadow(0 1px 1px #715d5040) drop-shadow(-3px 6px 5px #50433645)}
 .plan article{position:absolute;margin:0;width:48%;left:64%;top:32.14%;transform:translate(-50%,-50%);text-align:center}
 .plan article:nth-of-type(2){left:36%;top:54.71%}
 .plan article:last-of-type{top:77.28%}
@@ -68,7 +68,7 @@ input[type=text]{font:inherit;width:100%;color:white;background:none;border:0;bo
 label{display:block;margin:12px 0}
 input{accent-color:#bcd8ed;width:20px;height:20px;vertical-align:middle}
 button{background:#dce9f4;color:#24374a;border:0;display:block;margin:34px auto 0;cursor:pointer}
-footer{background:url(silk.png) center/100% 100%;padding:180px 5% 110px}
+footer{background:url(silk.webp) center/100% 100%;padding:180px 5% 110px}
 #timer{display:flex;justify-content:space-between;font-size:min(11vw,56px);margin:65px 0 95px}
 #timer small{display:block;font:18px C;letter-spacing:0;text-transform:none}
 footer h2{text-align:right;font-size:min(9vw,46px)}
@@ -85,7 +85,7 @@ footer h2{text-align:right;font-size:min(9vw,46px)}
 
 
 
-.pocket:after{content:"";position:absolute;inset:0;background:url(pearl-letter.png) 54% 49.9%/113.64% 260%;mask-image:radial-gradient(ellipse at 50% 56%,transparent 41%,black 54%);opacity:.85;clip-path:polygon(0 11%,50% 81%,100% 11%,100% 100%,0 100%)}
+.pocket:after{content:"";position:absolute;inset:0;background:url(pearl-letter.webp) 54% 49.9%/113.64% 260%;mask-image:radial-gradient(ellipse at 50% 56%,transparent 41%,black 54%);opacity:.85;clip-path:polygon(0 11%,50% 81%,100% 11%,100% 100%,0 100%)}
 .winter{overflow:clip}
 
 
@@ -97,7 +97,7 @@ footer h2{text-align:right;font-size:min(9vw,46px)}
 #rsvp input{flex-shrink:0}
 #rsvp button{padding:12px 18px;max-width:100%}
 #rsvp output{display:block;text-align:center;overflow-wrap:anywhere;margin:12px 9% 0;font-size:17px}
-footer{padding-top:90px;background-image:linear-gradient(#e0ebf5,transparent 11%),url(silk.png);background-size:100% 100%,100% 300%}
+footer{padding-top:90px;background-image:linear-gradient(#e0ebf5,transparent 11%),url(silk.webp);background-size:100% 100%,100% 300%}
 
 
 /* Свет скользит только по видимой части жемчужины. */
@@ -117,10 +117,10 @@ footer{padding-top:90px;background-image:linear-gradient(#e0ebf5,transparent 11%
 section:not(.dark) h2,.plan h2{color:#394f65}
 #invite p,.dark p,.place p,main section p{text-wrap:balance;line-height:1.24}
 .calendar{margin-top:54px}
-.dark{background-color:#465c71;background-image:url(paper-grain.svg),linear-gradient(#465c71,#526b82 48%,#465c71);background-blend-mode:soft-light,normal}
+.dark{background-color:#465c71;background-image:url(grain.png),linear-gradient(#465c71,#526b82 48%,#465c71);background-blend-mode:soft-light,normal}
 .place{background:linear-gradient(#fafaf4,#e1eaf2);padding-bottom:84px}
 .rsvp-wrap{padding:0 3% 56px;background:linear-gradient(#e1eaf2,#f8f6f1 48%,#e0ebf5)}
-#rsvp{isolation:isolate;background-image:url(paper-grain.svg),radial-gradient(ellipse at 25% 14%,#647b91,transparent 52%),linear-gradient(120deg,#43586f,#394f66 65%,#566d82);background-blend-mode:overlay,normal,normal;box-shadow:0 14px 26px -9px #253b5266,inset 2px 3px 4px #fff5,inset -2px -4px 8px #1a2e4580}
+#rsvp{isolation:isolate;background-image:url(grain.png),radial-gradient(ellipse at 25% 14%,#647b91,transparent 52%),linear-gradient(120deg,#43586f,#394f66 65%,#566d82);background-blend-mode:overlay,normal,normal;box-shadow:0 14px 26px -9px #253b5266,inset 2px 3px 4px #fff5,inset -2px -4px 8px #1a2e4580}
 #rsvp:before{content:"";position:absolute;inset:9px;border-radius:inherit;border:1px solid #fff9;box-shadow:0 1px 2px #172a3e88,inset 0 1px 2px #172a3e88;pointer-events:none}
 #rsvp:after{content:"";position:absolute;top:44px;left:calc(50% - 10px);width:20px;height:20px;border-radius:50%;background:radial-gradient(circle at 34% 26%,white 8%,#f8f4ec 24%,#b4b6c3 58%,#f5eadd 79%);box-shadow:0 3px 5px #1f324977,0 0 0 2px #eaded488}
 #rsvp h2{text-shadow:0 2px 2px #223a52}
@@ -129,7 +129,7 @@ section:not(.dark) h2,.plan h2{color:#394f65}
 #rsvp button,.map,.paper a{box-shadow:inset 0 1px 1px #fff7,0 3px 7px #20354a33}
 #rsvp button{background:linear-gradient(155deg,#fffdfa,#e5ebf0);color:#30465d}
 #rsvp button:active{transform:translateY(1px)}
-footer{background-image:linear-gradient(#e0ebf5,transparent 26%),url(silk.png)}
+footer{background-image:linear-gradient(#e0ebf5,transparent 26%),url(silk.webp)}
 
 .hearts{display:block;width:111.112%;margin:24px -5.556% 0}
 .hearts + #timer{margin:28px 0 70px}
@@ -143,3 +143,5 @@ footer{background-image:linear-gradient(#e0ebf5,transparent 26%),url(silk.png)}
  }
 }
 
+
+.offscreen .ribbon span,.offscreen .pearl-light,.offscreen .pearl-light:before,#rsvp.offscreen:after{animation-play-state:paused}
