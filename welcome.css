@@ -1,0 +1,48 @@
+@font-face{font-family:Monogram;src:url(great-vibes-latin.woff2)}
+html:has(#welcome[open]){overflow:hidden}
+#welcome{position:fixed;inset:0;width:min(540px,100%);height:100%;max-width:none;max-height:none;margin:auto;padding:0;border:none;overflow:hidden;background:#eee3da;color:#514943}
+#welcome::backdrop{background:transparent}
+#welcome[open]{display:grid;place-items:center}
+#welcome:before{content:"";position:absolute;inset:-40px;background:linear-gradient(145deg,#dfd2ca,#f7efe8 40%,#ebddd4 75%,#f9f1ea)}
+#welcome button{position:relative;display:block;width:min(100%,72svh);aspect-ratio:1169/1280;background:none;margin:0;padding:0;border-radius:0;box-shadow:none;color:inherit;container-type:inline-size;perspective:1600px;touch-action:manipulation}
+#welcome button:focus-visible{outline:none}#welcome button:focus-visible .prompt{text-decoration:underline;text-underline-offset:6px}
+.stationery,.lid,.inside,.front-fold{position:absolute;inset:0;pointer-events:none}
+.stationery,.lid{background:url(welcome.png) center/100% 100%}
+.stationery{mask-image:linear-gradient(transparent,#000 15%,#000 85%,transparent)}
+.lid{transform-origin:50% 19.5%;clip-path:polygon(4% 19.5%,95.6% 19.5%,95% 25%,93% 29%,71% 50%,71.5% 54%,69% 55%,67.5% 53%,64% 57%,63% 63%,55% 70%,51% 70.5%,43% 69%,37% 62%,36.8% 56%,31.5% 52%,29% 54%,27.7% 52%,28.5% 49%,7% 29%,5% 25%);backface-visibility:hidden;will-change:transform,clip-path}
+
+
+.prompt{position:absolute;top:89%;width:100%;left:0;font:500 clamp(10px,3.2cqw,15px) M;letter-spacing:.13em;text-transform:uppercase}
+.inside,.front-fold,.reverse-lid{width:100%;height:100%;opacity:0;pointer-events:none}
+#welcome.opening .inside,#welcome.opening .front-fold{opacity:1}
+#welcome.opening .lid{animation:unseal 1.35s cubic-bezier(.34,0,.38,1) forwards}
+#welcome.opening .prompt{opacity:0;transition:opacity .4s}
+
+@keyframes unseal{to{transform:rotateX(162deg)}}
+
+@media(prefers-reduced-motion:reduce){#welcome.opening,#welcome.opening .lid{animation-duration:.01s;animation-delay:0s}}
+
+.reverse-lid{position:absolute;inset:0;transform-origin:50% 19.5%;backface-visibility:hidden;transform:rotateX(180deg) scaleY(-1)}
+#welcome.opening .reverse-lid{opacity:1;animation:openBack 1.35s cubic-bezier(.34,0,.38,1) forwards}
+@keyframes openBack{to{transform:rotateX(342deg) scaleY(-1)}}
+@media(prefers-reduced-motion:reduce){#welcome.opening .reverse-lid{animation:none}}
+
+
+.arrival{position:absolute;left:0;bottom:85%;width:100%;font:400 min(9.7cqw,5.9svh)/.98 C,serif;letter-spacing:-.05em;text-transform:uppercase;color:#344355}
+#welcome.opening .arrival{opacity:0;transition:opacity .42s}
+#welcome button{margin-top:min(7svh,54px)}
+
+.initials{position:absolute;width:15.5%;left:41.1%;top:50.5%;color:#88694f;filter:drop-shadow(0 1px 0 #fff9)}
+.invitation-card{position:absolute;overflow:hidden;transform-origin:top center;pointer-events:none;background:#eef5fb;color:#344355;font:22px/1.08 C,serif;opacity:0.001;will-change:transform,clip-path}
+.opening .invitation-card{opacity:1}
+.invitation-card .ribbon span,html:has(#welcome[open]) header .ribbon span{animation-play-state:paused}
+.opening .invitation-card .ribbon{opacity:0;animation:showRibbon .8s 2.5s forwards}
+@keyframes showRibbon{to{opacity:1}}
+
+
+
+.invitation-card:after{content:"";position:absolute;top:calc(max(117svh,770px) - 9svh);left:0;width:100%;height:18svh;background:#fafaf4;border-radius:50% 50% 0 0/9svh 9svh 0 0}
+
+
+
+

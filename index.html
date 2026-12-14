@@ -1,0 +1,352 @@
+<!doctype html>
+<html lang="ru"><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="preload" href="welcome.png" as="image"><title>Дмитрий и Анастасия · 19 февраля 2027</title>
+<style>
+@font-face{font-family:C;src:url(cormorant-ru.woff2);unicode-range:U+0400-052F}
+@font-face{font-family:C;src:url(cormorant.woff2);unicode-range:U+0000-00FF}
+@font-face{font-family:G;src:url(great-vibes-cyrillic.woff2)}
+@font-face{font-family:M;src:url(Montserrat.ttf)}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;text-align:center;background:#fffdf8;color:#344f68;font:22px C,serif}
+header{height:100svh;min-height:580px;position:relative;overflow:hidden;background:radial-gradient(ellipse at 32% 65%,#fffefa 3%,transparent 55%),linear-gradient(133deg,#bed8ed,#eef7ff 35%,#adcde6)}
+.photo{position:absolute;right:0;width:49%;height:100%;object-fit:cover;filter:saturate(.74)}
+.cover{position:relative;width:51%;height:100%;display:grid;place-items:center}
+.strand{position:absolute;left:0;top:0;width:100%;height:23%;overflow:visible}
+small{font:500 clamp(10px,1vw,14px) M;letter-spacing:.28em;text-transform:uppercase}
+h1,h2,h3{font-weight:400;margin:0}
+h1{font-size:min(8vw,13svh);line-height:.98;letter-spacing:-.05em;margin:4vh 0 5vh}
+em{display:block;font: .64em/.7 G;color:#7199be}
+.intro{margin-top:9vh}
+.date{display:flex;align-items:center;justify-content:center;gap:20px;font-size:clamp(23px,2.4vw,40px);letter-spacing:.14em}
+.date:before,.date:after{content:"";width:13%;height:1px;background:#9eb6cc}
+.down{position:absolute;bottom:5%;border:1px solid #819db5;border-radius:50%;width:50px;height:50px;display:grid;place-items:center;color:inherit}
+section,footer{padding:90px 6%;position:relative}
+h2{font-size:clamp(38px,5vw,68px);line-height:1.04;letter-spacing:-.035em}
+p{max-width:510px;margin:22px auto;line-height:1.4;text-wrap:pretty}
+.calendar{max-width:580px;margin:62px auto 0}
+.month{display:flex;justify-content:space-between;font:clamp(38px,6vw,58px) G,C}
+table{width:100%;border-collapse:collapse;table-layout:fixed;font-size:clamp(21px,3vw,29px)}
+td,th{border-block:1px solid #aebfca;height:clamp(42px,8vw,60px);position:relative}
+th{font-size:.77em;font-weight:400}
+td svg{position:absolute;width:100%;height:116%;left:0;top:-7%;stroke:#5285af;fill:none;stroke-width:2.4}
+.blue{background:linear-gradient(125deg,#d2e6f5,#eff7fc,#c8e0f3);border-radius:50% 50% 0 0/50px 50px 0 0}
+article{margin:48px auto 0}
+time{font-size:48px;color:#527da1}
+h3{font-size:34px}
+article p{margin:10px auto}
+.map{display:inline-block;font:13px M;letter-spacing:.04em;color:white;background:#446985;text-decoration:none;padding:15px 25px;border-radius:32px;margin-top:8px}
+.map:hover{background:#304b66}
+details{margin:38px auto 0;max-width:360px}
+summary{cursor:pointer;list-style:none;background:linear-gradient(155deg,transparent 49%,#b4cde1 50%,transparent 51%) left/50% 100% no-repeat,linear-gradient(-155deg,transparent 49%,#b4cde1 50%,transparent 51%) right/50% 100% no-repeat,#eef6fc;padding:68px 0;box-shadow:0 10px 24px #52719026}
+summary span{border-radius:40px;padding:14px 22px;background:#486b8b;color:white;font:14px M}
+footer{padding-block:65px}footer h2{margin-top:20px}
+@media(max-aspect-ratio: 9/10),(max-width:700px){
+.cover{width:100%;display:block}
+.photo{width:100%;height:64%;bottom:0;mask-image:linear-gradient(transparent,#000 24%);object-position:50% 40%}
+.intro{position:absolute;top:16%;width:100%;margin:0}
+.strand{height:14%}
+h1{font-size:min(13.6vw,7.6svh);margin:2svh 0}
+.date{font-size:22px}
+.down{left:calc(50% - 23px);background:#fffef0de;bottom:3%;width:46px;height:46px}
+section{padding:66px 5%}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+<link rel="stylesheet" href="pearl.css?v=15">
+<link rel="stylesheet" href="welcome.css?v=6">
+<body>
+<dialog tabindex="-1" id="welcome" aria-label="Свадебное приглашение">
+<button type="button" aria-label="Открыть приглашение Дмитрия и Анастасии">
+<span class="stationery"></span><span class="arrival">Вам пришло<br>приглашение</span><svg class="reverse-lid" viewBox="0 0 1169 1280" aria-hidden="true">
+<defs>
+ <pattern id="velvet" width="400" height="130" patternUnits="userSpaceOnUse">
+ <g id="patch"><svg width="200" height="65" preserveAspectRatio="none" viewBox="912 590 145 65"><image href="welcome.png" width="1169" height="1280"/></svg></g>
+ <use href="#patch" transform="translate(400 0) scale(-1 1)"/>
+ <use href="#patch" transform="translate(0 130) scale(1 -1)"/>
+ <use href="#patch" transform="translate(400 130) scale(-1 -1)"/>
+ </pattern><linearGradient id="depth" x2="0" y2="1"><stop stop-color="#293646" stop-opacity=".36"/><stop offset=".35" stop-color="#fff" stop-opacity=".05"/><stop offset="1" stop-color="#fff" stop-opacity=".26"/></linearGradient>
+ <radialGradient id="edge"><stop offset=".68" stop-color="white"/><stop offset="1" stop-color="black"/></radialGradient>
+ <mask id="blend"><ellipse cx="584" cy="709" rx="395" ry="336" fill="url(#edge)"/></mask>
+</defs>
+<path id="liningShape" d="M47 249H1119Q1119 339 1070 394L635 823Q584 871 533 823L98 394Q47 339 47 249Z" fill="url(#velvet)"/>
+<use href="#liningShape" fill="url(#depth)"/>
+</svg>
+<svg class="inside" viewBox="0 0 1169 1280" aria-hidden="true">
+<path d="M47 249H1119V995H47Z" fill="url(#velvet)"/>
+<path d="M47 249H1119V995H47Z" fill="url(#depth)"/>
+</svg>
+<svg class="front-fold" viewBox="0 0 1169 1280" aria-hidden="true">
+<defs><clipPath id="pocketEdge"><path d="M47 253Q52 335 96 385L538 836Q585 879 633 836L1076 385Q1118 335 1119 253L1123 1041H46Z"/></clipPath></defs>
+<g clip-path="url(#pocketEdge)">
+<image href="welcome.png" width="1169" height="1280"/>
+<rect width="1169" height="1280" fill="url(#velvet)" mask="url(#blend)"/>
+<path d="M47 253Q52 335 96 385L538 836Q585 879 633 836L1076 385Q1118 335 1119 253" fill="none" stroke="#f8f6f1" stroke-width="5" opacity=".65"/>
+</g></svg>
+<span class="lid"><svg class="initials" viewBox="0 0 120 94" aria-hidden="true">
+<g fill="currentColor">
+<path d="M5 56C19 68 35 48 47 20Q51 14 56 13C43 37 31 76 5 56Z"/>
+<path d="M51 5C93 0 75 58 34 61C66 54 81 4 51 5Z"/>
+<path d="M71 80C86 77 88 39 106 26C91 51 93 86 71 80Z"/>
+</g>
+<g fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round">
+<path d="M39 19C13 30 16 6 50 5C90 4 70 57 34 61C-4 66 -4 42 17 42C31 42 28 55 19 53 M13 59Q33 62 52 15"/>
+<path d="M105 26C80 34 66 86 43 85C24 84 34 64 48 67C57 69 50 76 46 73 M69 80Q84 86 97 48 M59 59Q77 54 98 58Q109 58 112 50 M83 72Q86 85 98 73"/>
+</g></svg></span>
+<span class="prompt">Открыть приглашение</span>
+</button>
+</dialog>
+<script>
+const welcome=document.getElementById('welcome')
+if(!location.hash){
+ welcome.showModal(); welcome.focus({preventScroll:true})
+ const button=welcome.querySelector('button')
+ const dismiss=()=>{if(welcome.open)welcome.close()}
+ const paper=document.createElement('div')
+ paper.className='invitation-card'
+ paper.setAttribute('aria-hidden','true')
+ paper.inert=true
+ function prepare(){
+  if(!welcome.open||paper.firstChild)return
+  const copy=document.querySelector('header').cloneNode(true)
+  copy.querySelector('#gem').id='intro-gem'
+  copy.querySelector('.jewels').setAttribute('fill','url(#intro-gem)')
+  copy.querySelectorAll('[fill="url(#gem)"]').forEach(el=>el.setAttribute('fill','url(#intro-gem)'))
+  paper.style.cssText='width:'+welcome.clientWidth+'px;height:'+welcome.clientHeight+'px;left:0;top:0';paper.append(copy)
+  button.querySelector('.front-fold').before(paper)
+ }
+ document.addEventListener('DOMContentLoaded',prepare,{once:true})
+ welcome.addEventListener('close',()=>paper.remove(),{once:true})
+ button.addEventListener('click',()=>{
+  if(matchMedia('(prefers-reduced-motion: reduce)').matches){dismiss();return}
+  prepare()
+  const box=button.getBoundingClientRect()
+  const w=welcome.clientWidth,h=welcome.clientHeight
+  const start=box.width*.82/w
+  const top=box.top+box.height*.235
+  const drop=h-box.top+box.height*.3
+  const cut=Math.max(0,h-box.height*.54/start)
+  paper.style.cssText='width:'+w+'px;height:'+h+'px;left:'+(box.width-w)/2+'px;top:'+(top-box.top)+'px'
+  window.scrollTo({top:0,behavior:'instant'})
+  welcome.classList.add('opening')
+  const timing={duration:2800,delay:930,easing:'cubic-bezier(.36,0,.24,1)',fill:'both'}
+  button.animate([{transform:'translateY(0)'},{transform:'translateY('+drop+'px)'}],timing)
+  const pull=paper.animate([
+   {transform:'translateY(0) scale('+start+')',clipPath:'inset(0 0 '+cut+'px round 8px)'},
+   {transform:'translateY('+(-drop-top)+'px) scale(1)',clipPath:'inset(0 0 0px round 0px)'}
+  ],timing)
+  pull.finished.then(dismiss,dismiss)
+ },{once:true})
+ window.addEventListener('hashchange',dismiss,{once:true})
+}
+</script>
+<header><div class="ribbon"><span></span></div>
+<div class="arch"><img class="photo" src="love.webp" alt="Дмитрий и Анастасия у моря"></div>
+<svg class="garland" viewBox="0 0 390 176" aria-hidden="true">
+<defs><radialGradient id="gem" cx=".35" cy=".28" r=".76"><stop stop-color="#fff"/><stop offset=".26" stop-color="#fffefa"/><stop offset=".54" stop-color="#e4ebf2"/><stop offset=".84" stop-color="#9caec2"/><stop offset="1" stop-color="#fffef9"/></radialGradient></defs>
+<g fill="none" stroke="#fff9" stroke-width=".7">
+<path d="M-12 151 Q72 135 116 -14"/>
+<path d="M-8 71 Q49 73 83 -12"/>
+<path d="M151 -17 Q330 132 403 6"/>
+<path d="M249 -15 Q362 126 411 100"/>
+</g><g class="jewels" fill="url(#gem)"></g></svg><h1>Дмитрий<em>и</em>Анастасия</h1><div class="date">19.02.2027</div></header>
+<main><section id="invite"><h2>Дорогие родные<br>и близкие!</h2>
+<p>В этот зимний день мы станем семьёй. И мы хотим разделить его с теми, кто дорог нашему сердцу — с вами!</p>
+<div class="winter" id="envelope"><i class="pearl-light" aria-hidden="true"></i>
+  <button type="button" class="seal" aria-expanded="false" aria-controls="banquet" aria-label="Открыть карту банкета"></button>
+  <i class="lining"></i><i class="flap"></i><i class="pocket"></i><div class="paper" id="banquet" inert>
+    <div>Банкетный зал Aterra</div>
+    <address>Новосибирск, ул. Писарева, 1а</address>
+    <a target="_blank" rel="noopener" href="https://yandex.ru/maps/65/novosibirsk/?text=Новосибирск%2C%20ул.%20Писарева%2C%201а">Открыть карту ↗</a>
+  </div>
+  
+</div><div class="calendar"><div class="month">Февраль <span>2027</span></div>
+<table aria-label="Февраль 2027"><thead><tr><th>Пн<th>Вт<th>Ср<th>Чт<th>Пт<th>Сб<th>Вс</tr></thead><tbody></tbody></table></div></section>
+<div class="plan" id="timing"><h2>Тайминг дня</h2>
+<svg viewBox="0 0 390 700" aria-hidden="true">
+<defs>
+<radialGradient id="nacre" cx=".39" cy=".29" r=".73">
+<stop stop-color="#fff"/><stop offset=".23" stop-color="#fffefa"/><stop offset=".46" stop-color="#e0e1e9"/><stop offset=".69" stop-color="#bbb6b5"/><stop offset=".85" stop-color="#ece2d5"/><stop offset="1" stop-color="#fffdf5"/></radialGradient>
+<g id="bead"><circle r="8" fill="url(#nacre)"/><ellipse cx="-2.6" cy="-3.5" rx="2.4" ry="1.5" fill="white" transform="rotate(-23)"/><circle cx="4" cy="3" r="1" fill="#fff9"/></g>
+<g id="facet"><path d="M0 -33L4 -25L0 -19L-4 -25Z" fill="#fffcf4" stroke="#ad9881" stroke-width=".8"/><path d="M0 -32L3 -25H0L-3 -25L0 -20" fill="#b9bbc4"/><circle cy="-29" r="1" fill="white"/></g>
+</defs>
+<path id="line" stroke="#c3b6a6" fill="none" d="M393 52 C360 180 66 99 66 225 S324 271 324 383 S70 432 70 541 Q70 596 195 611"/>
+<g id="strand"></g>
+<g transform="translate(195 611)"><g id="pendant"><circle cy="10" r="5" stroke="#bfa88b" fill="none" stroke-width="2"/><g transform="translate(0 39) scale(.91 1)">
+<circle r="26" fill="#c1b09b"/><g id="facets"></g><circle r="20" fill="#f3e5d6" stroke="#ab9580"/><circle r="17.5" fill="url(#nacre)" stroke="#bfa88b"/><ellipse cx="-5" cy="-7" rx="4" ry="3" fill="white"/></g></g></g>
+<g stroke="currentColor" fill="none" stroke-width="1.1" opacity=".85">
+<g transform="translate(352 225)"><circle cx="-5" cy="-3" r="11"/><circle cx="5" cy="3" r="11"/><circle cx="5" cy="3" r="9"/></g>
+<path d="M21 363H51L36 382V401M28 401H44M26 369H46"/>
+<path d="M342 520V533Q346 542 350 533V520M346 520V562M361 562V520Q354 523 355 544H361"/>
+<path d="M138 222H159M232 383H253M138 541H159M140 95H174M216 95H250"/>
+</g></svg><article><time>15:00</time><h3>Регистрация<br>брака</h3></article>
+<article><time>16:30</time><h3>Сбор гостей<br>в Aterra</h3></article>
+<article><time>17:00</time><h3>Начало<br>банкета</h3></article></div>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs><clipPath id="wavy" clipPathUnits="objectBoundingBox"><path d="M0 .03 Q.0625 .085 .125 .03 T.25 .03 .375 .03 .5 .03 .625 .03 .75 .03 .875 .03 1 .03 V.97 Q.9375 .915 .875 .97 T.75 .97 .625 .97 .5 .97 .375 .97 .25 .97 .125 .97 0 .97 Z"/></clipPath></defs></svg><section class="dark" id="dress"><h2>Дресс-код</h2><p>Мы не выбирали обязательные цвета или стиль одежды. Приходите в том, в чём вам будет уютно и приятно праздновать вместе с нами.</p></section>
+<section><h2>Пожелания</h2><p>Самое главное для нас — провести этот день рядом с вами.</p>
+<i class="ball" style="width:16%;left:-5%"></i><i class="ball" style="width:7%;right:9%"></i>
+<h3 class="script">Цветы</h3><p>Вместо букета будем рады бутылочке вашего любимого вина. Откроем её за ужином и с теплом вспомним вас и наш свадебный день.</p></section>
+<section class="place"><h2 class="script">Роспись</h2><p>Будем счастливы, если вы разделите с нами этот трогательный момент!</p>
+<time style="font-size:min(9vw,44px)">19.02.2027 / 15:00</time><p>Дворец бракосочетания<br>Новосибирск, Красный проспект, 68</p>
+<a class="map" href="https://yandex.ru/maps/65/novosibirsk/?text=Новосибирск%20Красный%20проспект%2068" target="_blank" rel="noopener">открыть карту</a></section>
+<div class="rsvp-wrap"><section class="dark" id="rsvp"><h2>Анкета<br>гостя</h2>
+
+<form><label>Имя и фамилия<input type="text" name="guest" maxlength="120" autocomplete="name" required pattern=".*\S.*"></label>
+<p>Присутствие</p><div id="visit"></div><p>Что предпочитаете из напитков?</p><div id="drink"></div>
+<button type="submit">Отправить</button><output aria-live="polite"></output></form></section>
+</div><footer id="save-date"><div class="script">Save<br>the date</div><svg class="hearts" viewBox="0 0 940 228" aria-hidden="true">
+<defs>
+<filter id="soft-edge" x="-10%" y="-50%" width="120%" height="200%"><feGaussianBlur stdDeviation="6"/></filter>
+<mask id="heart-string"><path fill="none" stroke="white" stroke-width="33" stroke-linecap="round" stroke-linejoin="round" filter="url(#soft-edge)" d="M-10 162C66 190 103 112 202 120S312 212 403 195 Q481 135 489 64C478 13 423 12 397 59C354 7 284 48 330 126Q362 178 403 195 M531 199Q464 131 492 58C520 9 573 26 580 72C659 26 699 161 531 199 Q576 179 614 194C680 190 721 110 812 141S899 180 954 161"/></mask>
+</defs>
+<image href="hearts.png" width="940" height="228" mask="url(#heart-string)"/>
+</svg><div id="timer"></div><h2>С нетерпением<br>ждём встречи<br>с вами!</h2></footer></main>
+<script>
+document.querySelector('.ribbon span').textContent='приглашение на свадьбу • '.repeat(12)
+const seal=document.querySelector('.seal')
+const paper=document.querySelector('#banquet')
+function setEnvelope(open){
+ seal.setAttribute('aria-expanded',String(open))
+ seal.setAttribute('aria-label',open?'Закрыть конверт':'Открыть карту банкета')
+ paper.inert=!open
+}
+seal.addEventListener('click',()=>setEnvelope(paper.inert))
+seal.parentElement.addEventListener('keydown',e=>{
+ if(e.key==='Escape'){setEnvelope(false);seal.focus({preventScroll:true})}
+})
+const jewels=document.querySelector('.jewels')
+document.querySelectorAll('.garland path').forEach((path,k)=>{
+ const length=path.getTotalLength()
+ for(let d=0;d<length;){
+  const r=(k%2?2.4:3.6)+(k%2?1:2.6)*Math.sin(Math.PI*d/length)
+  const {x,y}=path.getPointAtLength(d)
+  jewels.insertAdjacentHTML('beforeend','<circle cx="'+x+'" cy="'+y+'" r="'+r+'"/>')
+  d+=2*r+.7
+ }
+})
+const line=document.querySelector('#line')
+const lengthOfString=line.getTotalLength()
+const beadCount=Math.round(lengthOfString/16.2)
+const strand=document.querySelector('#strand')
+for(let i=0;i<=beadCount;i++){
+ const {x,y}=line.getPointAtLength(i*lengthOfString/beadCount)
+ strand.insertAdjacentHTML('beforeend','<g transform="translate('+x+' '+y+')"><use href="#bead"/><circle class="shine" cx="-1" cy="-2" r="6" fill="white" opacity="0" style="animation-delay:'+i*.054+'s"/></g>')
+}
+for(let i=0;i<20;i++)document.querySelector('#facets').insertAdjacentHTML('beforeend','<use href="#facet" transform="rotate('+i*18+')"/>')
+const plan=document.querySelector('.plan')
+const beads=Array.from(strand.children)
+const charm=document.querySelector('#pendant').parentNode
+const motion=matchMedia('(prefers-reduced-motion: reduce)')
+const step=lengthOfString/beadCount
+// Cache the curve once so the moving beads keep a constant spacing.
+const samples=Array.from({length:Math.ceil(lengthOfString)+1},(_,i)=>line.getPointAtLength(i))
+line.style.strokeDasharray=lengthOfString
+function drawString(progress){
+ const tip=lengthOfString*progress
+ line.style.strokeDashoffset=lengthOfString-tip
+ for(let i=0;i<beads.length;i++){
+  const d=tip-(beadCount-i)*step
+  const bead=beads[i]
+  if(d<-.001){bead.style.display='none';continue}
+  bead.style.display=''
+  const k=Math.max(0,Math.floor(d)),a=samples[k],b=samples[k+1]||a
+  const f=(d-k)/Math.min(1,lengthOfString-k||1)
+  bead.setAttribute('transform','translate('+(a.x+(b.x-a.x)*f)+' '+(a.y+(b.y-a.y)*f)+')')
+ }
+ charm.style.opacity=Math.max(0,(progress-.988)/.012)
+}
+let frame,visible=false
+function runString(){
+ cancelAnimationFrame(frame)
+ plan.classList.remove('playing')
+ if(motion.matches){drawString(1);return}
+ drawString(0)
+ if(!visible)return
+ let start
+ function move(now){
+  if(start===undefined)start=now
+  const t=Math.min(1,(now-start)/3300)
+  drawString(t<.8?t/.9:1-(1-t)**2/.36)
+  if(t<1)frame=requestAnimationFrame(move)
+  else plan.classList.add('playing')
+ }
+ frame=requestAnimationFrame(move)
+}
+runString()
+motion.addEventListener('change',runString)
+new IntersectionObserver(entries=>{
+ const entry=entries[entries.length-1]
+ const next=entry.isIntersecting&&(visible||entry.intersectionRatio>=.12)
+ if(next!==visible){visible=next;runString()}
+},{threshold:[0,.12]}).observe(plan)
+function tick(){
+ const t=Math.max(0,Math.floor((Date.parse('2027-02-19T15:00:00+07:00')-Date.now())/1000))
+ document.querySelector('#timer').innerHTML=[t/86400,t/3600%24,t/60%60,t%60].map((n,i)=>'<div>'+String(Math.floor(n)).padStart(2,'0')+'<small>'+['дней','часов','минут','секунд'][i]+'</small></div>').join('')
+}
+tick();setInterval(tick,1000)
+for(const [id,list] of Object.entries({visit:['С удовольствием приду','К сожалению, не смогу','Сообщу позже'],drink:['Шампанское','Красное вино','Белое вино','Коньяк','Виски','Водка','Безалкогольные напитки']})){
+ document.getElementById(id).innerHTML=list.map(v=>'<label><input name="'+id+'" type='+(id==='visit'?'radio required':'checkbox')+' value="'+v+'"> '+v+'</label>').join('')
+}
+const form=document.querySelector('form'),out=document.querySelector('output')
+form.oninput=()=>out.textContent=''
+const SHEET_URL='https://script.google.com/macros/s/AKfycbxXz1-YvezKvJ3tFT-mN6vvkpPSQe7FCZMu_eXr8Da8D9QUYWJLQuxgP04gbUuceioZ-g/exec'
+form.onsubmit=async e=>{
+ e.preventDefault()
+ const submit=form.querySelector('button')
+ if(submit.disabled)return
+ const data=new FormData(form)
+ const guest=data.get('guest').trim()
+ const key='da2027:'+guest.toLowerCase().replace(/\s+/g,' ')
+ let id
+ try{id=localStorage.getItem(key)}catch{}
+ if(!id||!/^r[a-f0-9]{32}$/.test(id)){
+  id='r'+Array.from(crypto.getRandomValues(new Uint8Array(16)),b=>b.toString(16).padStart(2,'0')).join('')
+  try{localStorage.setItem(key,id)}catch{}
+ }
+ const body=new URLSearchParams({id,guest,visit:data.get('visit'),drinks:data.getAll('drink').join(', ')})
+ submit.disabled=true
+ out.textContent='Отправляем…'
+ try{
+  const response=await fetch(SHEET_URL,{method:'POST',body})
+  if(!response.ok||!(await response.json()).ok)throw Error()
+  out.textContent='Спасибо за ответ!'
+ }catch{
+  out.textContent='Не удалось подтвердить отправку. Попробуйте ещё раз.'
+ }finally{submit.disabled=false}
+}
+for(let i=1,row;i<=28;i++){
+if(i%7===1)row=document.querySelector('tbody').insertRow()
+const cell=row.insertCell()
+cell.textContent=i
+if(i===19){cell.setAttribute('aria-label','19 февраля, день свадьбы');cell.innerHTML+='<svg viewBox="0 0 70 60"><path d="M42 55C25 49 1 32 6 16C10 2 28 5 35 21C44 1 64 1 64 17Q64 32 40 56"/></svg>'}
+}
+</script></html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
